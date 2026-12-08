@@ -278,11 +278,19 @@
 
     function hentVerIkon(lux, regn) {
 
-        if (regn > 5) {
+        if (regn > 300) {
+            return "🌊";
+        }
+
+        if (regn > 100) {
+            return "☔";
+        }
+
+        if (regn > 50) {
             return "🌧️";
         }
 
-        if (regn > 0.5 && lux > 400) {
+        if (regn < 50 && regn > 4  && lux > 400) {
             return "🌦️";
         }
 
@@ -317,7 +325,7 @@
 
             let ikon;
 
-            if (m.time >= 22 || m.time < 6) {
+            if (m.time >= 22 || m.time < 6 ) {
 
                 ikon = "🌙";
 
