@@ -278,27 +278,35 @@
 
     function hentVerIkon(lux, regn) {
 
-        if (regn > 300) {
+        if (regn > 100) {
             return "🌊";
         }
 
-        if (regn > 100) {
+        if (regn > 40) {
             return "☔";
         }
 
-        if (regn > 50) {
+        if (regn > 10) {
             return "🌧️";
         }
 
-        if (regn < 50 && regn > 4  && lux > 400) {
+        if (lux < 10) {
+            return "🌙";
+        }
+
+        if (regn > 2 && lux > 400) {
             return "🌦️";
         }
 
-        if (lux > 700) {
+        if (lux > 35000) {
             return "☀️";
         }
 
-        if (lux > 300) {
+        if (lux > 15000) {
+            return "🌤️";
+        }
+
+        if (lux > 3000) {
             return "⛅";
         }
 
