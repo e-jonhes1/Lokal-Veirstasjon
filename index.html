@@ -278,28 +278,12 @@
 
     function hentVerIkon(lux, regn, temp) {
 
-        const no = new Date();
+        if (temp < 2) {
 
-        const månad = no.getMonth() + 1;
-    
-        if (månad >= 11 || månad <= 4) {
-    
             if (temp < -10) {
                 return "🥶";
             }
-    
-            if (temp < 0) {
-                return "❄️";
-            }
-    
-            return "🌡️";
-        }
-
-        if (temp < -10) {
-            return "🥶";
-        }
-
-        if (temp < 0) {
+        
             return "❄️";
         }
         
